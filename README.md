@@ -27,7 +27,6 @@ Unlike basic chatbot implementations that simply forward prompts to an AI model,
 *  Session-based chat management
 *  Historical chat retrieval
 *  RESTful API architecture
-*  Built-in rate limiting
 *  Global exception handling
 *  MySQL-backed persistence layer
 *  Responsive user interface
